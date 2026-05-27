@@ -1,0 +1,9 @@
+{
+  "total_contracts": 5000,
+  "disputed_contracts": 800,
+  "dispute_rate_pct": 16.0,
+  "avg_contract_value": 554191.19,
+  "value_at_risk": 430294651.99,
+  "high_risk_contracts": 290,
+  "total_value_at_risk": 2770955972.2
+}

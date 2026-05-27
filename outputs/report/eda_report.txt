@@ -1,0 +1,40 @@
+=================================================================
+COMMERCIAL CONTRACT DISPUTE RISK ANALYTICS - EDA REPORT
+=================================================================
+
+Dataset: 5000 contracts, 15 features
+
+--- KEY KPIs ---
+  Total Contracts:      5000
+  Disputed Contracts:   800 (16.0%)
+  Avg Contract Value:   $554,191.19
+  Value at Risk:        $430,294,651.99
+  High-Risk Contracts:  290
+
+--- TOP RISK FACTORS ---
+  1. Breach History: Contracts with prior breach have significantly higher dispute rates
+  2. Payment Delay: Delays >60 days correlate with highest dispute risk
+  3. Contract Type: Certain types (Construction, Loan) show elevated dispute rates
+  4. Contract Value: Higher-value contracts are more likely to be disputed
+  5. Party Type: Government & Contractor parties show higher dispute propensity
+
+--- RECOMMENDATIONS ---
+  1. Monitor contracts with payment delays >30 days
+  2. Implement stricter approval for high-value contracts (>$596,726)
+  3. Conduct compliance checks on parties with breach history
+  4. Review Construction & Loan contract templates for clarity
+  5. Establish early warning system for long-duration contracts (>2 years)
+
+--- CHARTS GENERATED (10) ---
+  - 01_dispute_by_contract_type.png
+  - 02_dispute_by_payment_delay.png
+  - 03_risk_category_distribution.png
+  - 04_value_by_risk_category.png
+  - 05_dispute_by_breach_history.png
+  - 06_dispute_by_party_type.png
+  - 07_dispute_by_duration.png
+  - 08_dispute_by_region.png
+  - 09_correlation_heatmap.png
+  - 10_disputed_by_party_type_count.png
+
+=================================================================
