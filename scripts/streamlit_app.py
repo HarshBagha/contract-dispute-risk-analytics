@@ -156,7 +156,8 @@ def get_data_description(df):
 
 # ── Session State ──────────────────────────────────────────────
 if 'df' not in st.session_state:
-    default_path = r'C:\Users\Harsh Bagha\OneDrive\Desktop\Work & Projects\New DataAnalystics Projects\Project 1\contract-dispute-risk-analytics\data\processed\contract_disputes_clean.csv'
+    script_dir = os.path.dirname(os.path.abspath(__file__))
+    default_path = os.path.join(script_dir, '..', 'data', 'processed', 'contract_disputes_clean.csv')
     try:
         st.session_state.df = pd.read_csv(default_path)
         st.session_state.source = "Default Dataset"
